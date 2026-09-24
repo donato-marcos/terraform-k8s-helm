@@ -14,7 +14,7 @@ output "helm_releases" {
 
 output "cilium_metadata" {
   description = "Metadados do release Cilium"
-  value       = module.helm_releases["cilium"].metadata
+  value       = module.helm_cilium["cilium"].metadata
 }
 
 output "argocd_metadata" {

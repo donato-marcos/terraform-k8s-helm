@@ -6,5 +6,9 @@ terraform {
       source  = "hashicorp/helm"
       version = "~> 3.2"
     }
+    null = {
+      source  = "hashicorp/null"
+      version = "3.3.2"
+    }
   }
 }

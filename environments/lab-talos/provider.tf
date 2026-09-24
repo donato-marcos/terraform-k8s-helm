@@ -8,3 +8,6 @@ provider "helm" {
     config_context = "admin@k8s-cluster"
   }
 }
+
+provider "null" {
+}
