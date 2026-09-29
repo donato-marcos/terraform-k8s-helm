@@ -14,6 +14,19 @@ helm_cilium = {
     wait             = true
     skip_crds        = false
     cleanup_on_fail  = true
+  },
+  tetragon = {
+    namespace        = "kube-system"
+    create_namespace = false
+    chart            = "tetragon"
+    repository       = "https://helm.cilium.io"
+    version          = "1.7.1"
+    values_files     = ["helm-values/tetragon-values.yaml"]
+    timeout          = 600
+    atomic           = true
+    wait             = true
+    skip_crds        = false
+    cleanup_on_fail  = true
   }
 }
 
